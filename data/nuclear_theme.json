@@ -1,0 +1,8 @@
+{
+  "name": "nuclear_energy",
+  "description": "Nuclear energy and uranium supply chain basket",
+  "tickers": ["CCJ", "SMR", "URNM", "BWXT", "LEU", "UEC", "NLR", "GEV"],
+  "sector": "Energy",
+  "tags": ["uranium", "clean_energy", "infrastructure"],
+  "created_at": "2024-01-01"
+}

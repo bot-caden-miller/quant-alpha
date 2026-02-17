@@ -1,0 +1,51 @@
+[tool.poetry]
+name = "quant-alpha"
+version = "0.1.0"
+description = "AI-powered stock research, backtesting, and paper trading system"
+authors = ["Caden Miller"]
+readme = "README.md"
+packages = [{include = "app"}, {include = "dashboard"}]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.111.0"
+uvicorn = {extras = ["standard"], version = "^0.30.0"}
+alpaca-py = "^0.25.0"
+pandas = "^2.2.0"
+numpy = "^1.26.0"
+vectorbt = "^0.26.2"
+sqlmodel = "^0.0.19"
+pydantic = "^2.7.0"
+pydantic-settings = "^2.3.0"
+apscheduler = "^3.10.4"
+python-dotenv = "^1.0.1"
+plotly = "^5.22.0"
+streamlit = "^1.36.0"
+yfinance = "^0.2.41"
+scipy = "^1.13.0"
+python-multipart = "^0.0.9"
+
+[tool.poetry.group.dev.dependencies]
+black = "^24.4.0"
+ruff = "^0.4.0"
+pre-commit = "^3.7.0"
+pytest = "^8.2.0"
+pytest-asyncio = "^0.23.0"
+httpx = "^0.27.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+
+[tool.ruff]
+line-length = 100
+select = ["E", "F", "I", "N", "UP", "ANN"]
+ignore = ["ANN101", "ANN102", "ANN002", "ANN003"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

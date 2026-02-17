@@ -1,0 +1,72 @@
+{
+  "id": 1,
+  "name": "alpha-v1",
+  "temperature": 0.65,
+  "created_at": "2024-06-15T14:32:00Z",
+  "parameters": {
+    "temperature": 0.65,
+    "sharpe_threshold": 0.545,
+    "momentum_window": 22,
+    "volatility_cap": 0.35,
+    "min_market_cap_b": 2.75,
+    "max_position_size": 0.175,
+    "rebalance_freq": "weekly",
+    "allowed_sectors": [
+      "Technology",
+      "Healthcare",
+      "Financials",
+      "Consumer Staples",
+      "Utilities",
+      "Industrials",
+      "Real Estate",
+      "Energy",
+      "Materials",
+      "Communication Services",
+      "Consumer Discretionary"
+    ],
+    "require_trend_confirmation": false,
+    "description": "Balanced growth — diversified across sectors with moderate risk tolerance.",
+    "weights": {
+      "AAPL": 0.1823,
+      "MSFT": 0.1654,
+      "NVDA": 0.1512,
+      "GOOGL": 0.1341,
+      "META": 0.1187,
+      "AMZN": 0.1093,
+      "JPM": 0.0894,
+      "V": 0.0496
+    },
+    "tickers": ["AAPL", "MSFT", "NVDA", "GOOGL", "META", "AMZN", "JPM", "V"]
+  },
+  "performance_summary": {
+    "total_return": 0.3241,
+    "sharpe": 1.187,
+    "max_drawdown": -0.1823,
+    "volatility": 0.2134,
+    "calmar": 1.779
+  },
+  "backtests": [
+    {
+      "id": 1,
+      "model_id": 1,
+      "start_date": "2022-01-01",
+      "end_date": "2024-01-01",
+      "total_return": 0.2876,
+      "sharpe": 0.9432,
+      "max_drawdown": -0.2341,
+      "volatility": 0.2087,
+      "created_at": "2024-06-15T14:35:00Z"
+    },
+    {
+      "id": 2,
+      "model_id": 1,
+      "start_date": "2023-01-01",
+      "end_date": "2024-06-01",
+      "total_return": 0.4512,
+      "sharpe": 1.5234,
+      "max_drawdown": -0.1234,
+      "volatility": 0.1987,
+      "created_at": "2024-06-15T14:38:00Z"
+    }
+  ]
+}
